@@ -18,6 +18,14 @@ PeerCam streams encrypted video over Apple’s peer-to-peer Wi-Fi link, so the t
   <img src="docs/images/direct-wifi-demo.jpg" width="760" alt="PeerCam’s Share camera screen with a labeled simulated webcam feed and Direct Wi-Fi callout">
 </p>
 
+## Extend your display and use its camera
+
+Use AirPlay to extend your desktop onto a second Mac. PeerCam sends that Mac’s built-in camera feed back to your call, so you can keep the meeting on the larger display and chat open on the laptop.
+
+<p align="center">
+  <img src="docs/images/airplay-meeting-concept.jpg" width="760" alt="Concept illustration with team chat on the laptop, a video meeting on the extended display, and arrows showing AirPlay and PeerCam camera feed directions.">
+</p>
+
 ## Try it
 
 | | In-app preview | Full virtual camera |
