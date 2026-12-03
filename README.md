@@ -28,7 +28,10 @@ PeerCam sends video from one Mac to another over an encrypted connection. Use th
 | **Requires** | Apple Silicon, macOS 14 or later | macOS 14 or later and Apple Developer signing for the extension |
 | **Video output** | Inside PeerCam | Inside PeerCam and in compatible camera apps |
 
-The preview is ad-hoc signed and unnotarized. macOS may block it on first launch. Use a fresh pairing code if the preview shows a Keychain error when saving a paired Mac.
+> [!NOTE]
+> **Preview pairing:** The ad-hoc preview can show “Paired devices could not be saved in Keychain.” If it does, use a fresh six-digit code the next time you connect. Saved pairing requires access to the macOS Keychain.
+
+The preview is ad-hoc signed and unnotarized. macOS may block it on first launch.
 
 1. Open PeerCam on both Macs.
 2. On the sender, select **Share camera**, choose a resolution, and click **Start Sharing**.
