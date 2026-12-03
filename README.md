@@ -18,8 +18,6 @@ PeerCam streams encrypted video over Apple’s peer-to-peer Wi-Fi link, so the t
   <img src="docs/images/direct-wifi-demo.jpg" width="760" alt="PeerCam’s Share camera screen with a labeled simulated webcam feed and Direct Wi-Fi callout">
 </p>
 
-<p align="center"><sub>Full macOS build shown with a simulated webcam feed.</sub></p>
-
 ## Try it
 
 | | In-app preview | Full virtual camera |
