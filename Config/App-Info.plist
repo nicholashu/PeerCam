@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>PeerCam</string>
+	<key>CFBundleExecutable</key>
+	<string>PeerCam</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>PeerCam</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.3.0</string>
+	<key>CFBundleVersion</key>
+	<string>21</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_peercam3._tcp</string>
+		<string>_peercam-pair._tcp</string>
+		<string>_peercam-resume._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>PeerCam shares this Mac’s camera with a nearby Mac after you press Start Sharing.</string>
+	<key>NSCameraUseContinuityCameraDeviceType</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>PeerCam discovers nearby Macs and sends encrypted camera video directly between them.</string>
+	<key>NSSystemExtensionUsageDescription</key>
+	<string>PeerCam adds a virtual camera so Zoom can use video from your other Mac.</string>
+	<key>PeerCamPreviewOnly</key>
+	<false/>
+</dict>
+</plist>

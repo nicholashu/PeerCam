@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = 1;
+	"classes" = {
+	};
+	"objectVersion" = 56;
+	"objects" = {
+		"F460D4B86C7438FA4F95EF29" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/AppModel.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"2A2895222B896EEFC4F093C5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F460D4B86C7438FA4F95EF29";
+		};
+		"3EF6DE1BEC846614CC1BE969" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/CameraCapture.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"7BFE33E7776813F7BFCD9DF8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "3EF6DE1BEC846614CC1BE969";
+		};
+		"2D8BCAD983A298B33347315D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/CameraDiagnostics.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"72EFEF7380BEDFBBD3EFF6C8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "2D8BCAD983A298B33347315D";
+		};
+		"637C4A5B74AF5D4A243C835A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/FrameDecoder.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4C278FC39C1ACC8CE511C040" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "637C4A5B74AF5D4A243C835A";
+		};
+		"C30CEF5D22291881372127C6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/KeychainTrustStore.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"36A846844B0104316CF3190B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "C30CEF5D22291881372127C6";
+		};
+		"A29B106B92BFF7B638859974" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/PeerCamApp.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"16F2342B0EBBE19EC8E40275" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A29B106B92BFF7B638859974";
+		};
+		"A1CB4A546F2F54DD1226F567" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/VideoCodec.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"08ADB6F3B7877A3C439908B1" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "A1CB4A546F2F54DD1226F567";
+		};
+		"FBEAB5B7C7FD5DED7D0D8AD4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/VideoPreview.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"4A19E654E7C38285F75B6DA8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FBEAB5B7C7FD5DED7D0D8AD4";
+		};
+		"FE00BB595C386303A9A004A4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCam/VirtualCameraBridge.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"93DA43F030808AAFF61097D4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FE00BB595C386303A9A004A4";
+		};
+		"901547BD85414792C0E390AB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/CameraConfiguration.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"01981CA98DE10B8023147F31" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "901547BD85414792C0E390AB";
+		};
+		"E13BDB858E68AD3CD43E3677" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/FramePacer.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"86BAFAB9AFC94177E9054111" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "E13BDB858E68AD3CD43E3677";
+		};
+		"E9437CFF57DF9768175644EB" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/PairingCrypto.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"676000FDAB9400BF2EDA45D9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "E9437CFF57DF9768175644EB";
+		};
+		"68251E2E08E7CE6DD0DFB2B4" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/PairingService.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"0885DCF9440C3E81EEAE5257" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "68251E2E08E7CE6DD0DFB2B4";
+		};
+		"1B97272E24944E30E9ABEE41" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/PeerAdvert.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DD9C38FB118207C8EF491E67" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1B97272E24944E30E9ABEE41";
+		};
+		"10076C3086B69C9652C21BFE" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/PeerTransport.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"DB8ECBB6ECB46BA2625D4C4A" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "10076C3086B69C9652C21BFE";
+		};
+		"49FA9C72F7054BF7EB5FC68E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/TrustedDevice.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"1725A3EB62A6D87AE31CAC86" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "49FA9C72F7054BF7EB5FC68E";
+		};
+		"DA5C8B3D041ADBAFD40ADC33" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/TrustedReconnectService.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"141728EC34AD804CF15E02FE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "DA5C8B3D041ADBAFD40ADC33";
+		};
+		"59DA38A2DF4DA173521AA204" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/VideoResolution.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"98DBDF1C6803B5E4F34050D8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "59DA38A2DF4DA173521AA204";
+		};
+		"BB0F9EB1CAF5E3116FD09EB2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/WireProtocol.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"BAF18CF01C40E275030C630D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BB0F9EB1CAF5E3116FD09EB2";
+		};
+		"98DD4642A2F5F066222A6C64" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Sources/PeerCamCrypto/PeerCamCrypto.c";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"33EC89E6C60C82A250233953" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "98DD4642A2F5F066222A6C64";
+		};
+		"A5660BF89DD2D657048780AB" = {
+			"isa" = "PBXGroup";
+			"children" = ("F460D4B86C7438FA4F95EF29", "3EF6DE1BEC846614CC1BE969", "2D8BCAD983A298B33347315D", "637C4A5B74AF5D4A243C835A", "C30CEF5D22291881372127C6", "A29B106B92BFF7B638859974", "A1CB4A546F2F54DD1226F567", "FBEAB5B7C7FD5DED7D0D8AD4", "FE00BB595C386303A9A004A4", "901547BD85414792C0E390AB", "E13BDB858E68AD3CD43E3677", "E9437CFF57DF9768175644EB", "68251E2E08E7CE6DD0DFB2B4", "1B97272E24944E30E9ABEE41", "10076C3086B69C9652C21BFE", "49FA9C72F7054BF7EB5FC68E", "DA5C8B3D041ADBAFD40ADC33", "59DA38A2DF4DA173521AA204", "BB0F9EB1CAF5E3116FD09EB2", "98DD4642A2F5F066222A6C64");
+			"name" = "App";
+			"sourceTree" = "<group>";
+		};
+		"0D25A9A11793BE91427A3D7D" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ("2A2895222B896EEFC4F093C5", "7BFE33E7776813F7BFCD9DF8", "72EFEF7380BEDFBBD3EFF6C8", "4C278FC39C1ACC8CE511C040", "36A846844B0104316CF3190B", "16F2342B0EBBE19EC8E40275", "08ADB6F3B7877A3C439908B1", "4A19E654E7C38285F75B6DA8", "93DA43F030808AAFF61097D4", "01981CA98DE10B8023147F31", "86BAFAB9AFC94177E9054111", "676000FDAB9400BF2EDA45D9", "0885DCF9440C3E81EEAE5257", "DD9C38FB118207C8EF491E67", "DB8ECBB6ECB46BA2625D4C4A", "1725A3EB62A6D87AE31CAC86", "141728EC34AD804CF15E02FE", "98DBDF1C6803B5E4F34050D8", "BAF18CF01C40E275030C630D", "33EC89E6C60C82A250233953");
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"36FBD618AFDC3C72386484BA" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "CameraExtension/CameraProvider.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6555613AA1C3E4C437872A79" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "36FBD618AFDC3C72386484BA";
+		};
+		"7F0B13C21A9140C6374C1DB2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "CameraExtension/CameraService.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"206D3E7843668CE99FAAC868" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "7F0B13C21A9140C6374C1DB2";
+		};
+		"592C49A683F895ED881B0863" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "CameraExtension/main.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"BFA5F989DABDF954EFEF9874" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "592C49A683F895ED881B0863";
+		};
+		"EB83B5E9107CED7834B756B0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/VideoResolution.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"407E2FD40899C0BBA34DF8FA" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "EB83B5E9107CED7834B756B0";
+		};
+		"61FEAFEB49022F31882CC9C8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Sources/PeerCamCore/CameraConfiguration.swift";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"6C7F0764D02B48FAB9A97E16" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "61FEAFEB49022F31882CC9C8";
+		};
+		"39E53A5B4D47BF25EC27D946" = {
+			"isa" = "PBXGroup";
+			"children" = ("36FBD618AFDC3C72386484BA", "7F0B13C21A9140C6374C1DB2", "592C49A683F895ED881B0863", "EB83B5E9107CED7834B756B0", "61FEAFEB49022F31882CC9C8");
+			"name" = "Extension";
+			"sourceTree" = "<group>";
+		};
+		"ABAB1DAEFEE463CAF5CC7A31" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ("6555613AA1C3E4C437872A79", "206D3E7843668CE99FAAC868", "BFA5F989DABDF954EFEF9874", "407E2FD40899C0BBA34DF8FA", "6C7F0764D02B48FAB9A97E16");
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"DEF93E8F8AC229A0D98BBEFA" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"path" = "PeerCam.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"87F88906E1FE65AD72091384" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.system-extension";
+			"path" = "com.peercam.PeerCam.CameraExtension.systemextension";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"4EDC8BFAFC6BD936B849F38C" = {
+			"isa" = "PBXGroup";
+			"children" = ("DEF93E8F8AC229A0D98BBEFA", "87F88906E1FE65AD72091384");
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"97A63A01E61FD439E8760B8E" = {
+			"isa" = "PBXGroup";
+			"children" = ("A5660BF89DD2D657048780AB", "39E53A5B4D47BF25EC27D946", "4EDC8BFAFC6BD936B849F38C");
+			"sourceTree" = "<group>";
+		};
+		"DD552121ED5263B36102189A" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"MACOSX_DEPLOYMENT_TARGET" = "14.0";
+				"SWIFT_VERSION" = "5.0";
+				"SDKROOT" = "macosx";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"REGISTER_APP_GROUPS" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_IDENTITY" = "Apple Development";
+				"ENABLE_HARDENED_RUNTIME" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"CURRENT_PROJECT_VERSION" = "21";
+				"MARKETING_VERSION" = "0.3.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.peercam.PeerCam.CameraExtension";
+				"PRODUCT_NAME" = "com.peercam.PeerCam.CameraExtension";
+				"EXECUTABLE_NAME" = "PeerCamCamera";
+				"INFOPLIST_FILE" = "Config/Extension-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Extension.entitlements";
+				"SKIP_INSTALL" = "YES";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SYSTEM_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/../Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+			};
+			"name" = "Debug";
+		};
+		"C1A8F56B6A256D53D4565266" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"MACOSX_DEPLOYMENT_TARGET" = "14.0";
+				"SWIFT_VERSION" = "5.0";
+				"SDKROOT" = "macosx";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"REGISTER_APP_GROUPS" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_IDENTITY" = "Apple Development";
+				"ENABLE_HARDENED_RUNTIME" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"CURRENT_PROJECT_VERSION" = "21";
+				"MARKETING_VERSION" = "0.3.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.peercam.PeerCam.CameraExtension";
+				"PRODUCT_NAME" = "com.peercam.PeerCam.CameraExtension";
+				"EXECUTABLE_NAME" = "PeerCamCamera";
+				"INFOPLIST_FILE" = "Config/Extension-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/Extension.entitlements";
+				"SKIP_INSTALL" = "YES";
+				"APPLICATION_EXTENSION_API_ONLY" = "YES";
+				"SYSTEM_EXTENSION_API_ONLY" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/../Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"D3399A6F5E66527CF4376BA3" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("DD552121ED5263B36102189A", "C1A8F56B6A256D53D4565266");
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Debug";
+		};
+		"E56D0D10E7FBD5A0251B398D" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "PeerCamCamera";
+			"buildConfigurationList" = "D3399A6F5E66527CF4376BA3";
+			"buildPhases" = ("ABAB1DAEFEE463CAF5CC7A31");
+			"buildRules" = ();
+			"dependencies" = ();
+			"productName" = "PeerCamCamera";
+			"productReference" = "87F88906E1FE65AD72091384";
+			"productType" = "com.apple.product-type.system-extension";
+		};
+		"23F2BC07A75D3A635DFE41DD" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "87F88906E1FE65AD72091384";
+			"settings" = {
+				"ATTRIBUTES" = ("CodeSignOnCopy", "RemoveHeadersOnCopy");
+			};
+		};
+		"29C296BFB12C7EC437BC3604" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"dstPath" = "$(CONTENTS_FOLDER_PATH)/Library/SystemExtensions";
+			"dstSubfolderSpec" = 16;
+			"files" = ("23F2BC07A75D3A635DFE41DD");
+			"name" = "Embed System Extensions";
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"6D1DE3AB287622A07B902120" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "985959785319747668373CC6";
+			"proxyType" = 1;
+			"remoteGlobalIDString" = "E56D0D10E7FBD5A0251B398D";
+			"remoteInfo" = "PeerCamCamera";
+		};
+		"5F2AABE8DFB1638A4A4E9731" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "E56D0D10E7FBD5A0251B398D";
+			"targetProxy" = "6D1DE3AB287622A07B902120";
+		};
+		"AAC97F95C3FA2F4E9BEFA072" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text";
+			"path" = "Vendor/BoringSSL/LICENSE";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"51C3FF43DC76D4B75AD861B6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "AAC97F95C3FA2F4E9BEFA072";
+		};
+		"DBBFC30291D55CDD50B10B32" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ("51C3FF43DC76D4B75AD861B6");
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"6CCC433D89988F3E2859E1DB" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"MACOSX_DEPLOYMENT_TARGET" = "14.0";
+				"SWIFT_VERSION" = "5.0";
+				"SDKROOT" = "macosx";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"REGISTER_APP_GROUPS" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_IDENTITY" = "Apple Development";
+				"ENABLE_HARDENED_RUNTIME" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"CURRENT_PROJECT_VERSION" = "21";
+				"MARKETING_VERSION" = "0.3.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.peercam.PeerCam";
+				"PRODUCT_NAME" = "PeerCam";
+				"INFOPLIST_FILE" = "Config/App-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/App.entitlements";
+				"HEADER_SEARCH_PATHS" = "$(inherited) $(SRCROOT)/Vendor/BoringSSL/include $(SRCROOT)/Sources/PeerCamCrypto/include";
+				"SWIFT_INCLUDE_PATHS" = "$(inherited) $(SRCROOT)/Sources/PeerCamCrypto/include";
+				"OTHER_LDFLAGS" = ("$(inherited)", "$(SRCROOT)/Vendor/BoringSSL/lib/libcrypto.a", "-lc++");
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/../Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+			};
+			"name" = "Debug";
+		};
+		"60E450B27FD0D02DD5AA6B63" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"MACOSX_DEPLOYMENT_TARGET" = "14.0";
+				"SWIFT_VERSION" = "5.0";
+				"SDKROOT" = "macosx";
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"REGISTER_APP_GROUPS" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"CODE_SIGN_IDENTITY" = "Apple Development";
+				"ENABLE_HARDENED_RUNTIME" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "NO";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"CURRENT_PROJECT_VERSION" = "21";
+				"MARKETING_VERSION" = "0.3.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "com.peercam.PeerCam";
+				"PRODUCT_NAME" = "PeerCam";
+				"INFOPLIST_FILE" = "Config/App-Info.plist";
+				"CODE_SIGN_ENTITLEMENTS" = "Config/App.entitlements";
+				"HEADER_SEARCH_PATHS" = "$(inherited) $(SRCROOT)/Vendor/BoringSSL/include $(SRCROOT)/Sources/PeerCamCrypto/include";
+				"SWIFT_INCLUDE_PATHS" = "$(inherited) $(SRCROOT)/Sources/PeerCamCrypto/include";
+				"OTHER_LDFLAGS" = ("$(inherited)", "$(SRCROOT)/Vendor/BoringSSL/lib/libcrypto.a", "-lc++");
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/../Frameworks";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"C80A5F14EA3F0FB9A377385D" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("6CCC433D89988F3E2859E1DB", "60E450B27FD0D02DD5AA6B63");
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Debug";
+		};
+		"28842F0FBEF7D211F304ACBC" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "PeerCam";
+			"buildConfigurationList" = "C80A5F14EA3F0FB9A377385D";
+			"buildPhases" = ("0D25A9A11793BE91427A3D7D", "DBBFC30291D55CDD50B10B32", "29C296BFB12C7EC437BC3604");
+			"buildRules" = ();
+			"dependencies" = ("5F2AABE8DFB1638A4A4E9731");
+			"productName" = "PeerCam";
+			"productReference" = "DEF93E8F8AC229A0D98BBEFA";
+			"productType" = "com.apple.product-type.application";
+		};
+		"433548979C024CC63B5F3B8D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"MACOSX_DEPLOYMENT_TARGET" = "14.0";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+			};
+			"name" = "Debug";
+		};
+		"B800A40FDE6F0A0218D9BCD2" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"MACOSX_DEPLOYMENT_TARGET" = "14.0";
+				"SWIFT_VERSION" = "5.0";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+			"name" = "Release";
+		};
+		"3060FD7BB02642FF578B9053" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("433548979C024CC63B5F3B8D", "B800A40FDE6F0A0218D9BCD2");
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Debug";
+		};
+		"985959785319747668373CC6" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"LastUpgradeCheck" = "2700";
+				"BuildIndependentTargetsInParallel" = "YES";
+				"TargetAttributes" = {
+					"28842F0FBEF7D211F304ACBC" = {
+						"CreatedOnToolsVersion" = "27.0";
+						"SystemCapabilities" = {
+							"com.apple.SystemExtension" = {
+								"enabled" = 1;
+							};
+							"com.apple.Sandbox" = {
+								"enabled" = 1;
+							};
+						};
+					};
+					"E56D0D10E7FBD5A0251B398D" = {
+						"CreatedOnToolsVersion" = "27.0";
+					};
+				};
+			};
+			"buildConfigurationList" = "3060FD7BB02642FF578B9053";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = 0;
+			"knownRegions" = ("en", "Base");
+			"mainGroup" = "97A63A01E61FD439E8760B8E";
+			"productRefGroup" = "4EDC8BFAFC6BD936B849F38C";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = ("28842F0FBEF7D211F304ACBC", "E56D0D10E7FBD5A0251B398D");
+		};
+	};
+	"rootObject" = "985959785319747668373CC6";
+}

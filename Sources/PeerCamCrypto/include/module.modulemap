@@ -1,0 +1,6 @@
+// Exposes only the narrow PeerCam SPAKE2 wrapper to Swift. BoringSSL's own
+// headers stay private to this target so no other module can reach libcrypto.
+module PeerCamCrypto {
+    header "PeerCamCrypto.h"
+    export *
+}

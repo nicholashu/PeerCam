@@ -1,0 +1,19 @@
+upstream: https://github.com/google/boringssl
+commit: 8eb25be6fa18d475291122887a7bccd3762ff236
+commit_date: 2026-09-24T13:17:11-07:00
+commit_subject: "ssl: test: Record hint traces into JSON"
+license: Apache-2.0 (see LICENSE)
+
+Exact revision used to build Vendor/BoringSSL/lib/libcrypto.a.
+
+Build flags (see scripts/build-pairing-crypto.sh):
+  cmake -DCMAKE_BUILD_TYPE=Release
+        -DCMAKE_OSX_ARCHITECTURES=<arch>
+        -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0
+        -DOPENSSL_NO_ASM=ON
+        -DGO_EXECUTABLE=
+  target: crypto
+
+Slices are built separately and merged with lipo -create, producing a
+universal libcrypto.a containing x86_64 and arm64. Static link only; nothing is
+installed at runtime and no shared library is produced.
