@@ -52,7 +52,6 @@ aside p { margin-top: .6rem; }
   .shell { width: calc(100% - 2rem); }
   .masthead { min-height: 4.25rem; }
   .hero { padding-top: 3rem; }
-  .desktop { display: none; }
   .measurements, .start { grid-template-columns: 1fr; }
   .setup img { border-radius: .65rem; }
 }

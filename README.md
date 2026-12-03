@@ -4,7 +4,7 @@
 
 <h1 align="center">PeerCam</h1>
 
-<p align="center">Use another Mac’s camera as your webcam over direct Wi-Fi.</p>
+<p align="center">Your camera, nearby.</p>
 
 <p align="center">
   <a href="https://github.com/nicholashu/PeerCam/releases/tag/v0.3.0-preview.21">Download preview</a> ·
@@ -12,7 +12,7 @@
   <a href="LICENSE">MIT license</a>
 </p>
 
-Direct Wi-Fi connects two Macs without a shared router. If a direct connection is unavailable, switch to your local network. PeerCam sends encrypted video at up to 1080p and 30 fps, depending on the camera. There are no accounts or relay servers.
+Use another Mac’s camera as your webcam. Direct Wi-Fi connects two Macs without a shared router. If a direct connection is unavailable, switch to your local network. PeerCam sends encrypted video at up to 1080p and 30 fps, depending on the camera. There are no accounts or relay servers.
 
 <p align="center">
   <img src="docs/images/direct-wifi-demo.jpg" width="760" alt="PeerCam’s Share camera screen with a labeled simulated webcam feed and Direct Wi-Fi callout">
