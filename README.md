@@ -18,6 +18,8 @@ PeerCam sends video from one Mac to another over an encrypted connection. Use th
   <img src="docs/images/share-camera.png" width="760" alt="PeerCam’s Share camera screen with camera and resolution controls and the camera off">
 </p>
 
+<p align="center"><sub>Share camera screen in the full macOS build.</sub></p>
+
 ## Try it
 
 | | In-app preview | Full virtual camera |
