@@ -6,6 +6,7 @@ swift build -c release --product PeerCam
 bin_dir="$(swift build -c release --show-bin-path)"
 app_path="$PWD/build/PeerCam.app"
 mkdir -p "$app_path/Contents/MacOS" "$app_path/Contents/Resources"
+cp Config/PeerCam.icns "$app_path/Contents/Resources/"
 cp Vendor/BoringSSL/LICENSE "$app_path/Contents/Resources/BoringSSL-LICENSE"
 cp "$bin_dir/PeerCam" "$app_path/Contents/MacOS/PeerCam"
 python3 - "$app_path" <<'PY'

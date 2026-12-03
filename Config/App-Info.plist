@@ -8,6 +8,8 @@
 	<string>PeerCam</string>
 	<key>CFBundleExecutable</key>
 	<string>PeerCam</string>
+	<key>CFBundleIconFile</key>
+	<string>PeerCam.icns</string>
 	<key>CFBundleIdentifier</key>
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleName</key>

@@ -73,7 +73,9 @@ app_settings = dict(common, PRODUCT_BUNDLE_IDENTIFIER='com.peercam.PeerCam', PRO
                     LD_RUNPATH_SEARCH_PATHS='$(inherited) @executable_path/../Frameworks')
 license_ref = add('CryptoLicense', isa='PBXFileReference', lastKnownFileType='text', path='Vendor/BoringSSL/LICENSE', sourceTree='SOURCE_ROOT')
 license_build = add('CryptoLicenseBuild', isa='PBXBuildFile', fileRef=license_ref)
-resources_phase = add('AppResources', isa='PBXResourcesBuildPhase', buildActionMask=2147483647, files=[license_build], runOnlyForDeploymentPostprocessing=0)
+icon_ref = add('AppIcon', isa='PBXFileReference', lastKnownFileType='image.icns', path='Config/PeerCam.icns', sourceTree='SOURCE_ROOT')
+icon_build = add('AppIconBuild', isa='PBXBuildFile', fileRef=icon_ref)
+resources_phase = add('AppResources', isa='PBXResourcesBuildPhase', buildActionMask=2147483647, files=[license_build, icon_build], runOnlyForDeploymentPostprocessing=0)
 app_target = add('AppTarget', isa='PBXNativeTarget', name='PeerCam',
     buildConfigurationList=configurations('App', app_settings), buildPhases=[phases['App'],resources_phase,embed_phase],
     buildRules=[], dependencies=[dependency], productName='PeerCam', productReference=app_product,

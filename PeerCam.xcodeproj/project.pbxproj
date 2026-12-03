@@ -415,10 +415,20 @@
 			"isa" = "PBXBuildFile";
 			"fileRef" = "AAC97F95C3FA2F4E9BEFA072";
 		};
+		"20CAA4801EEF50C02A7BE9D0" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "image.icns";
+			"path" = "Config/PeerCam.icns";
+			"sourceTree" = "SOURCE_ROOT";
+		};
+		"03E6C20028943FA15CF9AF13" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "20CAA4801EEF50C02A7BE9D0";
+		};
 		"DBBFC30291D55CDD50B10B32" = {
 			"isa" = "PBXResourcesBuildPhase";
 			"buildActionMask" = 2147483647;
-			"files" = ("51C3FF43DC76D4B75AD861B6");
+			"files" = ("51C3FF43DC76D4B75AD861B6", "03E6C20028943FA15CF9AF13");
 			"runOnlyForDeploymentPostprocessing" = 0;
 		};
 		"6CCC433D89988F3E2859E1DB" = {
