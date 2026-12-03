@@ -7,7 +7,7 @@
 <p align="center">Your camera, nearby.</p>
 
 <p align="center">
-  <a href="https://github.com/nicholashu/PeerCam/releases/tag/v0.3.0-preview.21">Download preview</a> ·
+  <a href="https://github.com/nicholashu/PeerCam/releases/tag/v1.0.0">Download preview</a> ·
   <a href="docs/guide.md#build">Build from source</a> ·
   <a href="LICENSE">MIT license</a>
 </p>
@@ -30,7 +30,7 @@ Use AirPlay to put the call on your second Mac. PeerCam sends that Mac’s camer
 
 | | In-app preview | Full virtual camera |
 | --- | --- | --- |
-| **Get it** | [Download the preview](https://github.com/nicholashu/PeerCam/releases/tag/v0.3.0-preview.21) | [Build and sign with Xcode](docs/guide.md#build) |
+| **Get it** | [Download the preview](https://github.com/nicholashu/PeerCam/releases/tag/v1.0.0) | [Build and sign with Xcode](docs/guide.md#build) |
 | **Requires** | Apple Silicon and macOS 14 or later | macOS 14 or later and Apple Developer signing |
 | **Video output** | Inside PeerCam | Inside PeerCam and in Zoom or other compatible apps |
 

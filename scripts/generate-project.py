@@ -49,7 +49,7 @@ common = dict(MACOSX_DEPLOYMENT_TARGET='14.0', SWIFT_VERSION='5.0', SDKROOT='mac
               ALWAYS_SEARCH_USER_PATHS='NO',
               REGISTER_APP_GROUPS='YES',
               CODE_SIGN_STYLE='Automatic', CODE_SIGN_IDENTITY='Apple Development', ENABLE_HARDENED_RUNTIME='YES',
-              SWIFT_EMIT_LOC_STRINGS='NO', GENERATE_INFOPLIST_FILE='NO', CURRENT_PROJECT_VERSION='21', MARKETING_VERSION='0.3.0')
+              SWIFT_EMIT_LOC_STRINGS='NO', GENERATE_INFOPLIST_FILE='NO', CURRENT_PROJECT_VERSION='24', MARKETING_VERSION='1.0')
 ext_settings = dict(common, PRODUCT_BUNDLE_IDENTIFIER='com.peercam.PeerCam.CameraExtension',
                     PRODUCT_NAME='com.peercam.PeerCam.CameraExtension', EXECUTABLE_NAME='PeerCamCamera',
                     INFOPLIST_FILE='Config/Extension-Info.plist', CODE_SIGN_ENTITLEMENTS='Config/Extension.entitlements',
