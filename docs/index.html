@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102522">
+<meta name="description" content="Use another Mac’s camera as your webcam. PeerCam sends encrypted video over direct Wi-Fi or your local network.">
+<meta property="og:title" content="PeerCam — Use another Mac’s camera">
+<meta property="og:image" content="https://nicholashu.github.io/PeerCam/images/airplay-meeting-concept.jpg">
+<title>PeerCam — Use another Mac’s camera</title>
+<link rel="icon" type="image/png" href="images/peercam-logo.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="shell masthead">
+  <a class="wordmark" href="./"><img src="images/peercam-logo.png" width="36" height="36" alt="">PeerCam</a>
+  <nav aria-label="Main"><a href="#benchmark">Benchmark</a><a href="https://github.com/nicholashu/PeerCam">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="shell hero" aria-labelledby="title">
+    <h1 id="title">Use another Mac’s<br class="desktop"> camera as your webcam.</h1>
+    <p class="intro">Connect two Macs over Direct Wi-Fi without a shared router. PeerCam sends encrypted video directly between them.</p>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/nicholashu/PeerCam/releases/tag/v0.3.0-preview.21">Download preview ↓</a>
+      <a class="button" href="https://github.com/nicholashu/PeerCam/blob/main/docs/guide.md#build">Build from source ↗</a>
+    </div>
+    <p class="note">The preview plays video inside PeerCam. For Zoom and other camera apps, build the signed camera extension.</p>
+  </section>
+  <figure class="shell setup">
+    <img src="images/airplay-meeting-concept.jpg" width="1250" height="782" alt="A laptop shows team chat while a second Mac shows the video meeting. Arrows show the AirPlay display and the PeerCam camera feed.">
+    <figcaption>AirPlay extends your desktop. PeerCam sends the second Mac’s camera back to the call.</figcaption>
+  </figure>
+  <section class="performance" id="benchmark" aria-labelledby="benchmark-title">
+    <div class="shell">
+      <h2 id="benchmark-title">Direct Wi-Fi benchmark</h2>
+      <div class="measurements">
+        <article><h3>Network round trip</h3><p class="metric"><strong>13.3</strong> ms</p><p>vs 149.7 ms on regular Wi-Fi</p></article>
+        <article><h3>Acknowledged frame rate</h3><p class="metric"><strong>30.0</strong> fps</p><p>vs 26.3 fps on regular Wi-Fi</p></article>
+        <article><h3>Delivered video payload</h3><p class="metric"><strong>2.40</strong> Mbps</p><p>vs 2.10 Mbps on regular Wi-Fi</p></article>
+      </div>
+      <p class="method">Medians across three 20-second trials per route on one pair of Macs. Round-trip times are 95th percentiles. The synthetic test offered 2.40 Mbps on both routes and excluded camera capture and encoding.</p>
+    </div>
+  </section>
+  <section class="shell start" aria-labelledby="start-title">
+    <div>
+      <h2 id="start-title">Pair two Macs</h2>
+      <ol>
+        <li>On the sender, choose <strong>Share camera</strong> and click <strong>Start Sharing</strong>.</li>
+        <li>On the receiver, choose <strong>Use camera</strong> and enter the six-digit code.</li>
+        <li>With the full build, approve the camera extension and select the sender’s camera in your video app.</li>
+      </ol>
+    </div>
+    <aside aria-labelledby="preview-title">
+      <h3 id="preview-title">About the preview</h3>
+      <p>Requires Apple Silicon and macOS 14 or later. It is ad-hoc signed and unnotarized, so macOS may block first launch. If a Keychain warning appears, use a fresh pairing code next time.</p>
+    </aside>
+  </section>
+</main>
+<footer class="shell foot">
+  <p>PeerCam · MIT licensed</p>
+  <nav aria-label="Project">
+    <a href="https://github.com/nicholashu/PeerCam/issues">Support</a>
+    <a href="https://github.com/nicholashu/PeerCam/blob/main/docs/privacy.md">Privacy</a>
+  </nav>
+</footer>
+</body>
+</html>
