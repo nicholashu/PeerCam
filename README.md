@@ -46,7 +46,7 @@ The [build and usage guide](docs/guide.md) covers signing, camera extension appr
 
 ## Direct Wi-Fi benchmark
 
-<img src="docs/images/wifi-benchmark.png" width="700" alt="Observed 95th-percentile round-trip times on one pair of Macs were 14.8 ms over Direct Wi-Fi and 153.9 ms over regular Wi-Fi.">
+<img src="docs/images/wifi-benchmark.png" width="700" alt="Observed 95th-percentile round-trip times on one pair of Macs were 14.8 ms over Direct Wi-Fi and 153.9 ms over regular Wi-Fi. Acknowledged frame rates were 30.0 fps over Direct Wi-Fi and 26.0 fps over regular Wi-Fi.">
 
 Both runs used encrypted transport, the same interactive-video traffic priority, and 10 KB synthetic frames at a target of 30 fps. The observed sender acknowledgement rates were 30 fps on Direct Wi-Fi and 26 fps on regular Wi-Fi. Each run lasted about eight seconds on one pair of Macs. These results measure the transport only. Actual performance varies with the Macs, network, and radio conditions.
 
