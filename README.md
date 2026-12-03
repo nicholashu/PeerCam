@@ -4,7 +4,7 @@
 
 <h1 align="center">PeerCam</h1>
 
-<p align="center">Use another Mac’s camera as your webcam.</p>
+<p align="center">Use another Mac’s camera as your webcam over direct Wi-Fi.</p>
 
 <p align="center">
   <a href="https://github.com/nicholashu/PeerCam/releases/tag/v0.3.0-preview.21">Download preview</a> ·
@@ -12,13 +12,13 @@
   <a href="LICENSE">MIT license</a>
 </p>
 
-PeerCam sends video from one Mac to another over an encrypted connection. Use the camera on an iMac across the room, or put a spare Mac to work as a second angle. With the signed camera extension installed on the receiving Mac, the feed appears under the sending Mac’s name in Zoom and other apps that support macOS camera extensions.
+PeerCam streams encrypted video over Apple’s peer-to-peer Wi-Fi link, so the two Macs can connect without joining the same Wi-Fi network. Use the camera on an iMac across the room, or put a spare Mac to work as a second angle. If a direct link is unavailable, use your local network. With the signed camera extension installed on the receiving Mac, the feed appears under the sending Mac’s name in Zoom and other apps that support macOS camera extensions.
 
 <p align="center">
-  <img src="docs/images/share-camera.png" width="760" alt="PeerCam’s Share camera screen with camera and resolution controls and the camera off">
+  <img src="docs/images/direct-wifi-demo.jpg" width="760" alt="PeerCam’s Share camera screen with a labeled simulated webcam feed and Direct Wi-Fi callout">
 </p>
 
-<p align="center"><sub>Share camera screen in the full macOS build.</sub></p>
+<p align="center"><sub>Full macOS build shown with a simulated webcam feed.</sub></p>
 
 ## Try it
 
@@ -40,7 +40,7 @@ The preview is ad-hoc signed and unnotarized. macOS may block it on first launch
 ## What it does
 
 - Streams up to 1080p at 30 fps, depending on the sending camera.
-- Pairs with a six-digit code and sends video over encrypted local-network or direct Wi-Fi connections. There are no app accounts or relay servers.
+- Pairs with a six-digit code and streams directly between the two Macs. There are no app accounts or relay servers.
 - In the full build, starts physical capture when an app opens the virtual camera and stops capture when the last app releases it.
 - Shares video only. Keep using your usual microphone.
 
